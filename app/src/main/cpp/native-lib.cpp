@@ -36,7 +36,7 @@ Java_com_hooligan_mpqtool_MainActivity_extractMpqFile(
 
     {
         DWORD fileSize = SFileGetFileSize(hFile, NULL);
-        if (fileSize == STORM_INVALID_SIZE) {
+        if (fileSize == SFILE_INVALID_SIZE) {
             LOGE("Failed to get file size for: %s", fileName);
             goto cleanup;
         }
