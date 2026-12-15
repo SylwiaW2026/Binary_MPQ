@@ -54,7 +54,7 @@ jobs:
             "platforms;android-33" \
             "build-tools;33.0.2" \
             "ndk;25.2.9519653" \
-            "cmake;3.22.1"
+            "cmake;3.31.6"
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
